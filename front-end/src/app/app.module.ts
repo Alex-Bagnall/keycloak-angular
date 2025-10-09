@@ -7,11 +7,17 @@ import {AppComponent} from './app.component';
 import {WelcomeComponent} from './components/welcome/welcome.component';
 import {routes} from './app.routes';
 import {BrowserModule} from '@angular/platform-browser';
+import {RetailerComponent} from "./components/retailer/retailer.component";
+import {ConsumerComponent} from "./components/consumer/consumer.component";
+import {UnauthorisedComponent} from "./components/unauthorised/unauthorised.component";
 
 @NgModule({
   declarations: [
     AppComponent,
-    WelcomeComponent// Declare your components here
+    WelcomeComponent,
+    RetailerComponent,
+    ConsumerComponent,
+    UnauthorisedComponent
   ],
   imports: [
     CommonModule,
